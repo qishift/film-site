@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Киновечер</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="noise"></div>
+<div class="gradient-bg"></div>
+
+<div class="container">
+  <div class="header">
+    <div class="badge-flash">🔥 СЕГОДНЯ</div>
+    <h1 class="glitch" data-text="НОЧНОЙ КИНОТЕАТР">НОЧНОЙ КИНОТЕАТР</h1>
+    <p class="tagline">не знаешь что включить? <span class="accent">мы поможем</span></p>
+  </div>
+
+  <div class="filter-section">
+    <div class="filter-title">🎭 ЖАНРЫ</div>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-genre="all">все</button>
+      <button class="filter-btn" data-genre="Криминал">криминал</button>
+      <button class="filter-btn" data-genre="Драма">драма</button>
+      <button class="filter-btn" data-genre="Комедия">комедия</button>
+      <button class="filter-btn" data-genre="Боевик">боевик</button>
+      <button class="filter-btn" data-genre="Триллер">триллер</button>
+      <button class="filter-btn" data-genre="Фантастика">фантастика</button>
+      <button class="filter-btn" data-genre="Хоррор">ужасы</button>
+      <button class="filter-btn" data-genre="Аниме">аниме</button>
+    </div>
+  </div>
+
+  <div class="button-group">
+    <button class="random-btn" id="randomFilmBtn">
+      <span class="btn-bg"></span>
+      <span class="btn-text">🎲 СЛУЧАЙНЫЙ ФИЛЬМ</span>
+    </button>
+    <button class="mood-btn" id="moodBtn">
+      <span class="btn-bg"></span>
+      <span class="btn-text">🌙 ПО НАСТРОЕНИЮ</span>
+    </button>
+  </div>
+
+  <div id="filmContainer"></div>
+
+  <div class="favorites-section">
+    <div class="favorites-header">
+      <h3>❤️ ИЗБРАННОЕ</h3>
+      <button class="clear-favs" id="clearFavsBtn">очистить</button>
+    </div>
+    <div id="favoritesList" class="favorites-list"></div>
+  </div>
+
+  <footer>
+    <div class="footer-lines"></div>
+    <p>НОЧНОЙ КИНОТЕАТР · ВЫБЕРИ НАСТРОЕНИЕ · СОХРАНЯЙ ЛЮБИМОЕ</p>
+  </footer>
+</div>
+
+<!-- модальное окно для выбора настроения -->
+<div class="mood-modal" id="moodModal">
+  <div class="mood-modal-content">
+    <div class="mood-modal-header">
+      <h2>какое у тебя настроение?</h2>
+      <button class="mood-modal-close" id="closeMoodModal">✕</button>
+    </div>
+    <div class="mood-options">
+      <button class="mood-option" data-mood="happy"><span class="mood-emoji">😎</span><span class="mood-text">весёлое</span><span class="mood-genre">комедия</span></button>
+      <button class="mood-option" data-mood="sad"><span class="mood-emoji">🥀</span><span class="mood-text">грустное</span><span class="mood-genre">драма</span></button>
+      <button class="mood-option" data-mood="excited"><span class="mood-emoji">💥</span><span class="mood-text">активное</span><span class="mood-genre">боевик</span></button>
+      <button class="mood-option" data-mood="scared"><span class="mood-emoji">🔪</span><span class="mood-text">страшное</span><span class="mood-genre">ужасы</span></button>
+      <button class="mood-option" data-mood="dreamy"><span class="mood-emoji">✨</span><span class="mood-text">мечтательное</span><span class="mood-genre">фэнтези</span></button>
+      <button class="mood-option" data-mood="tense"><span class="mood-emoji">🌪️</span><span class="mood-text">напряжённое</span><span class="mood-genre">триллер</span></button>
+      <button class="mood-option" data-mood="curious"><span class="mood-emoji">🤔</span><span class="mood-text">загадочное</span><span class="mood-genre">детектив</span></button>
+      <button class="mood-option" data-mood="chill"><span class="mood-emoji">🍿</span><span class="mood-text">спокойное</span><span class="mood-genre">мультфильм</span></button>
+    </div>
+    <div class="mood-random">
+      <button id="randomMoodBtn">🎲 НЕ ЗНАЮ, ВЫБЕРИ ЗА МЕНЯ</button>
+    </div>
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
